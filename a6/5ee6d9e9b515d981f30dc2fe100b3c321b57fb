@@ -1,0 +1,22 @@
+README.md
+  s_670217b1f31a35::t_379c696c42afc9 1-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a65ee6d9e9b515d981f30dc2fe100b3c321b57fb",
+  "prompts": {},
+  "sessions": {
+    "s_670217b1f31a35": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28c0f-4e0b-7d73-aead-b1df65f5988b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "伊单 <eden.wyd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_379c696c42afc9": 4
+  }
+}
