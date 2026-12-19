@@ -1,0 +1,86 @@
+config/BiMark.json
+  h_febe97d5b8ffdb 1-11
+config/MPAC.json
+  h_febe97d5b8ffdb 1-8
+config/SegMark.json
+  h_febe97d5b8ffdb 1-9
+config/WorldCup.json
+  h_febe97d5b8ffdb 1-21
+data/c4/c4.jsonl
+  h_febe97d5b8ffdb 1-10222
+data/code/code.jsonl
+  h_febe97d5b8ffdb 1-200
+data/math/math.jsonl
+  h_febe97d5b8ffdb 1-7462
+data/opengen/opengen.jsonl
+  h_febe97d5b8ffdb 1-7711
+data/qa/qa.jsonl
+  h_febe97d5b8ffdb 1-200
+data/sum/sum.jsonl
+  h_febe97d5b8ffdb 1-13368
+data/trans/trans.jsonl
+  h_febe97d5b8ffdb 1-2998
+main.py
+  h_febe97d5b8ffdb 1-720
+requirements.txt
+  h_febe97d5b8ffdb 1-234
+run.sh
+  h_febe97d5b8ffdb 1-126
+utils/attack.py
+  h_febe97d5b8ffdb 1-436
+utils/generalizedReedSolomon/__init__.py
+  h_febe97d5b8ffdb 1-2
+utils/generalizedReedSolomon/basereedsolomon.py
+  h_febe97d5b8ffdb 1-42
+utils/generalizedReedSolomon/generalizedreedsolo.py
+  h_febe97d5b8ffdb 1-313
+utils/generalizedReedSolomon/helper.py
+  h_febe97d5b8ffdb 1-121
+utils/generation.py
+  h_febe97d5b8ffdb 1-588
+utils/metrics.py
+  h_febe97d5b8ffdb 1-331
+utils/prf.py
+  h_febe97d5b8ffdb 1-168
+utils/transformers_config.py
+  h_febe97d5b8ffdb 1-26
+utils/utils.py
+  h_febe97d5b8ffdb 1-78
+watermark/auto_config.py
+  h_febe97d5b8ffdb 1-65
+watermark/auto_watermark.py
+  h_febe97d5b8ffdb 1-50
+watermark/base.py
+  h_febe97d5b8ffdb 1-80
+watermark/bimark/__init__.py
+  h_febe97d5b8ffdb 1-2
+watermark/bimark/bimark.py
+  h_febe97d5b8ffdb 1-497
+watermark/mpac/__init__.py
+  h_febe97d5b8ffdb 1-2
+watermark/mpac/mpac.py
+  h_febe97d5b8ffdb 1-509
+watermark/segmark/__init__.py
+  h_febe97d5b8ffdb 1-2
+watermark/segmark/segmark.py
+  h_febe97d5b8ffdb 1-335
+watermark/worldcup/__init__.py
+  h_febe97d5b8ffdb 1-2
+watermark/worldcup/detector.py
+  h_febe97d5b8ffdb 1-257
+watermark/worldcup/detector_bayesian_torch.py
+  h_febe97d5b8ffdb 1-591
+watermark/worldcup/worldcup.py
+  h_febe97d5b8ffdb 1-829
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "63984df1729cb6d5cb2c87abe6ad7debb684b6bd",
+  "prompts": {},
+  "humans": {
+    "h_febe97d5b8ffdb": {
+      "author": "伊单 <eden.wyd@antgroup.com>"
+    }
+  }
+}
