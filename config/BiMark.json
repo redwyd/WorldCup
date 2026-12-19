@@ -1,0 +1,11 @@
+{
+    "algorithm_name": "BiMark",
+    "top_k": 50,
+    "c_key": 530773,
+    "bit_idx_key": 283519,
+    "delta": 1.0,
+    "alpha": 1,
+    "gamma": 0.5,
+    "window_size": 2,
+    "layers_num": 10
+}
